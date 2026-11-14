@@ -61,7 +61,7 @@ zoom_url: "https://pvpanther.zoom.us/j/82727435994?pwd=vYILMYMzQMO76js6WqcM19cWj
 						107 Seminars
 					</span>
 					<span class="badge" style="background-color: #FEF3C7; color: #D97706; border: 1px solid rgba(217,119,6,0.3); font-size: 0.72rem;">
-						<i class="fa-regular fa-clock me-1"></i> 3 Upcoming
+						<i class="fa-regular fa-clock me-1"></i> 2 Upcoming
 					</span>
 				</div>
 			</div>
@@ -123,7 +123,7 @@ zoom_url: "https://pvpanther.zoom.us/j/82727435994?pwd=vYILMYMzQMO76js6WqcM19cWj
 <tr>
   <td><strong>Nov. 18, 2026</strong></td>
   <td><a href="https://www.pvamu.edu/cheg/cheg-faculty-olanrewaju/"><strong>Kazeem Olanrewaju</strong></a>, Ph.D., Associate Professor, <a href="https://www.pvamu.edu/cheg">Chemical Engineering Department</a>, <a href="https://www.pvamu.edu/engineering/">Roy G. Perry College of Engineering</a>, <a href="https://www.pvamu.edu">Prairie View A&amp;M University</a></td>
-  <td><span class="badge bg-light text-secondary border font-monospace" style="font-weight: normal;">TBD</span></td>
+  <td><a href="{{ site.baseurl }}/blog/talks/CCSB-Seminar-Olanrewaju-Numerical-Modeling-Glucose-Formation/">Numerical Modeling of Glucose Formation and Transformation to Non-Digestive Oligosaccharide in the Proximal Small Intestine</a></td>
 </tr>
 <tr>
   <td><strong>Dec. 02, 2026</strong></td>

@@ -19,9 +19,9 @@
   },
   {
     "id": "talk-2026-11-18",
-    "speaker": "Kazeem Olanrewaju, Ph.D.",
+    "speaker": "Kazeem Olanrewaju",
     "institution": "Prairie View A&M University",
-    "affiliation_detail": "Kazeem Olanrewaju, Ph.D., Associate Professor, Chemical Engineering Department, Roy G. Perry College of Engineering, Prairie View A&M University",
+    "affiliation_detail": "[Kazeem Olanrewaju](https://www.pvamu.edu/cheg/cheg-faculty-olanrewaju/), Ph.D., Associate Professor, [Chemical Engineering Department](https://www.pvamu.edu/cheg), [Roy G. Perry College of Engineering](https://www.pvamu.edu/engineering/), [Prairie View A&M University](https://www.pvamu.edu)",
     "city": "Prairie View",
     "state": "TX",
     "country": "USA",
@@ -30,9 +30,9 @@
     "date": "2026-11-18",
     "year": 2026,
     "semester": "Fall 2026",
-    "title": "Upcoming CCSB Seminar (Kazeem Olanrewaju, Ph.D.)",
-    "url": "/talks/",
-    "photo": "",
+    "title": "Numerical Modeling of Glucose Formation and Transformation to Non-Digestive Oligosaccharide in the Proximal Small Intestine",
+    "url": "/blog/talks/CCSB-Seminar-Olanrewaju-Numerical-Modeling-Glucose-Formation/",
+    "photo": "/images/talks/speakers/kazeem-olanrewaju.jpg",
     "status": "upcoming"
   },
   {
