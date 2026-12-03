@@ -11,7 +11,7 @@ venue-inperson: CCSB Conference Room ELEN 231
 venue-ece: ECE Conference Room ELEN 315D or Zoom
 webinar: https://pvpanther.zoom.us/j/82727435994?pwd=vYILMYMzQMO76js6WqcM19cWjF3aDp.1
 recording: 
-talkslide: 
+talkslide: /pdfs/talks/2026-12-02-CCSB-Seminar-Wu-Gut-Microbiota-Metabolite-Metabolic-Diseases.pdf
 categories: [blog, talks]
 tags: [ccsb-seminar]
 event: CCSB-Seminar
